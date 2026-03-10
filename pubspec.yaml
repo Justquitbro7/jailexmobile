@@ -1,0 +1,37 @@
+name: jailex_mobile
+description: "Jailex Command Center Mobile App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  video_player: any
+  shared_preferences: any
+  http: any
+  web_socket_channel: any
+  flutter_tts: any
+  url_launcher: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/jailex_store_icon_512.png
+
+# THE J-KILLER CONFIG (Updated to /images/)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/jailex_store_icon_512.png"
+  adaptive_icon_background: "#050914"
+  adaptive_icon_foreground: "assets/images/jailex_store_icon_512.png"
